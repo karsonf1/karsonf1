@@ -22,8 +22,8 @@ what I've already learned and continiue to develop my knowledge in regards to CS
 ---
 
 ### 💼 Current Projects
-- 🎮 **Trivia Game (C++)** — Led a 4-person team as Project Manager for a course project; implemented question logic, scoring, and Git collaboration.  
-- 🌐 **Web Trivia Game (JavaScript)** — Created a browser-based trivia app with score tracking and responsive UI using HTML, CSS, and JS.  
+- 🎮 **Trivia Game (C++)** — Led a 4-person team as Project Manager for a course project; implemented question logic, scoring, and Git collaboration, as well as JavaFX UI interactivity.
+- 🌐 **Web Trivia Game (JavaScript)** — Created a browser-based trivia app with question timers, user submitted and interactive elements, responsive UI, and filtration system for question objects.
 
 *(More projects coming soon — stay tuned!)*  
 
