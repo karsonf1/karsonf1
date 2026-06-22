@@ -1,30 +1,48 @@
-# 👋 Hello, my name is Karson Frost
+# karson
 
-### 💪🏼 About me
-
-🎓 I’m a **Computer Science student at the University of South Alabama** with a strong passion for **Software Development** and **Artificial Intelligence**. I have a special interest in software development and have always been determined to build a career in which I can build upon 
-what I've already learned and continiue to develop my knowledge in regards to CS and Software Engineering. Outside of my day-to-day computing obsession, I can be found at the nearest trading card store🃏, at the gym💪🏼, playing my guitar🎸, or listening to Blues and bluegrass music♫. 
-
-### 👨🏻‍💼 What I’m Working On
-
-- ⚙️ Improving my full-stack development skills
-- 🎯 Preparing for internships in software engineering and Computer Science
-
-
+> full-stack dev @ CGI  
+> React & .NET | learning game engines & 3D  
+> curious about agentic workflows | C++, Python | ACM @ South
 
 ---
 
-### 🤖 Tech Stack
-**Languages:** Java · C++ · Python · HTML · CSS · JavaScript  
-**Tools & Frameworks:** Git · GitHub · VS Code · Eclipse · Agile · UML  
-**Other:** Leadership · Team Collaboration · Problem Solving
+## ▪ Tech Stack
+
+**Frontend**  
+`React` `Vite` `JavaScript` `TypeScript`
+
+**Backend**  
+`.NET Framework` `SQL/SSMS` `C++`
+
+**Learning**  
+`Game Engines` `3D Modeling` `Agentic AI` `Python`
 
 ---
 
-### 💼 Current Projects
-- 🎮 **Trivia Game (C++)** — Led a 4-person team as Project Manager for a course project; implemented question logic, scoring, and Git collaboration, as well as JavaFX UI interactivity.
-- 🌐 **Web Trivia Game (JavaScript)** — Created a browser-based trivia app with question timers, user submitted and interactive elements, responsive UI, and filtration system for question objects.
+## ▪ Projects
 
-*(More projects coming soon — stay tuned!)*  
+### Current Work
+Full-stack React + .NET @ CGI  
+Exploring production architectures. Learning from code review.  
+`active` `production` `2024–present`
 
 ---
+
+### Flashcard Reviewer
+Semester-long study helper app. Led a team of 6 as Project Manager.  
+Built real understanding of AGILE & Waterfall methodologies, Git workflows, and version control in practice. First serious lesson in how design decisions compound.  
+`learning` `leadership` `web app` `2024`
+
+---
+
+### Hipster Trivia
+Small-scale trivia game with user-submitted questions, filtering, categorization.  
+Focused on clean UI/UX. Shipped but no longer maintained.  
+`prototype` `archived` `2023`
+
+---
+
+## ▪ About
+
+I like staying in motion and not getting stuck, but I always get stuck.  
+I don't stay stuck.
