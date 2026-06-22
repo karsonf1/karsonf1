@@ -24,21 +24,21 @@
 ### Current Work
 Full-stack React + .NET @ CGI  
 Exploring production architectures. Learning from code review.  
-`active` `production` `2024–present`
+`active` `production` `2026–present`
 
 ---
 
 ### Flashcard Reviewer
 Semester-long study helper app. Led a team of 6 as Project Manager.  
 Built real understanding of AGILE & Waterfall methodologies, Git workflows, and version control in practice. First serious lesson in how design decisions compound.  
-`learning` `leadership` `web app` `2024`
+`learning` `leadership` `web app` `2025`
 
 ---
 
 ### Hipster Trivia
 Small-scale trivia game with user-submitted questions, filtering, categorization.  
 Focused on clean UI/UX. Shipped but no longer maintained.  
-`prototype` `archived` `2023`
+`prototype` `archived` `2024`
 
 ---
 
